@@ -1,0 +1,19 @@
+[build-system]
+requires = ["setuptools>=61"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "database-query-optimizer-lab"
+version = "1.0.0"
+description = "A runnable laboratory for SQL parsing, cost-based planning, index advice, execution, and reporting"
+readme = "README.md"
+requires-python = ">=3.10"
+license = { text = "MIT" }
+authors = [{ name = "Ammar Abdel Fattah (عمار عبد الفتاح)" }]
+dependencies = []
+
+[project.scripts]
+query-optimizer-lab = "query_optimizer_lab.cli:main"
+
+[tool.setuptools.packages.find]
+where = ["src"]
